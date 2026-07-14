@@ -1,0 +1,9 @@
+*.keras
+*.h5
+Training/
+Testing/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
